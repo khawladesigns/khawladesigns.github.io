@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khawladesigns.github.io/sitemap.xml
